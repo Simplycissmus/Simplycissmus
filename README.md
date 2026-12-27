@@ -13,4 +13,4 @@ The trace above is the current drawn by two chain actuators closing a window. Wh
 | [Swiss knowledge retrieval](https://github.com/Simplycissmus/aeberhard-ai-rag-public) | A Claude Code plugin for exploring Swiss law, parliamentary records, statistics and research. Public plugin, invitation required for the service. |
 | [Model railway control](https://github.com/Simplycissmus/RP2040_PCF8575_Eisenbahn_Steuerung) | A model railway with RP2040 controllers and PCF8575 I/O expanders. |
 
-[**aeberhard.ai**](https://aeberhard.ai) · [Hardware workbench](https://aeberhard.ai/#hardware) · [Board explorer](https://simplycissmus.github.io/s3-controllers/)
+[aeberhard.ai](https://aeberhard.ai)
