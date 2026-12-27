@@ -11,13 +11,10 @@ The trace above is the current drawn by two chain actuators closing a window. Wh
 | [WindowMaster S3 Controller](https://github.com/Simplycissmus/windowmaster-s3-controller) | A 24 V window controller with KiCad sources, ESP-IDF firmware, MQTT and measured travel data. [See the repair](https://github.com/Simplycissmus/windowmaster-s3-controller/tree/main/hardware/photos) |
 | [S3 Controllers](https://github.com/Simplycissmus/s3-controllers) | Four PC fan channels and a front-panel prototype on one ESP32-S3. [Follow the fan signal in your browser](https://simplycissmus.github.io/s3-controllers/#cooling/J_FAN1) |
 | [Swiss knowledge retrieval](https://github.com/Simplycissmus/aeberhard-ai-rag-public) | A Claude Code plugin for exploring Swiss law, parliamentary records, statistics and research. Public plugin, invitation required for the service. |
-| [Model railway control](https://github.com/Simplycissmus/RP2040_PCF8575_Eisenbahn_Steuerung) | My father kept his switches. I wrote the RP2040 firmware and a [working model of the control desk](https://simplycissmus.github.io/RP2040_PCF8575_Eisenbahn_Steuerung/). Try switching from D2 to D4. |
+| [Model railway control](https://github.com/Simplycissmus/RP2040_PCF8575_Eisenbahn_Steuerung) | My father kept his switches. His railway now runs on [our ESP32-S3 CarrierBoard V2.3](https://simplycissmus.github.io/RP2040_PCF8575_Eisenbahn_Steuerung/#hardware). [Try the original Pico controls](https://simplycissmus.github.io/RP2040_PCF8575_Eisenbahn_Steuerung/#simulator). |
 
-## Contributing to Meshtastic
+## Earlier contributions
 
-Two fixes I contributed to [Meshtastic firmware](https://github.com/meshtastic/firmware) have been merged. Both deal with what happens when a radio is left on its own.
-
-- [GPS startup on RP2040](https://github.com/meshtastic/firmware/pull/11630) keeps the watchdog fed while the radio waits for a response from the GPS module.
-- [Failed assertions on RP2xx0](https://github.com/meshtastic/firmware/pull/11853) now leave a log entry and restart the device instead of leaving it stuck.
+In 2026 I contributed two fixes to Meshtastic firmware. One [keeps the watchdog fed during GPS startup on RP2040](https://github.com/meshtastic/firmware/pull/11630). The other [logs a failed assertion and restarts the radio on RP2xx0](https://github.com/meshtastic/firmware/pull/11853).
 
 [How I work · aeberhard.ai](https://aeberhard.ai/#workflow)
