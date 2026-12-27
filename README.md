@@ -11,7 +11,7 @@ The trace above is the current drawn by two chain actuators closing a window. Wh
 | [WindowMaster S3 Controller](https://github.com/Simplycissmus/windowmaster-s3-controller) | A 24 V window controller with KiCad sources, ESP-IDF firmware, MQTT and measured travel data. [See the repair](https://github.com/Simplycissmus/windowmaster-s3-controller/tree/main/hardware/photos) |
 | [S3 Controllers](https://github.com/Simplycissmus/s3-controllers) | Four PC fan channels and a front-panel prototype on one ESP32-S3. [Follow the fan signal in your browser](https://simplycissmus.github.io/s3-controllers/#cooling/J_FAN1) |
 | [Swiss knowledge retrieval](https://github.com/Simplycissmus/aeberhard-ai-rag-public) | A Claude Code plugin for exploring Swiss law, parliamentary records, statistics and research. Public plugin, invitation required for the service. |
-| [Model railway control](https://github.com/Simplycissmus/RP2040_PCF8575_Eisenbahn_Steuerung) | My father kept his switches. His railway now runs on [our ESP32-S3 CarrierBoard V2.3](https://simplycissmus.github.io/RP2040_PCF8575_Eisenbahn_Steuerung/#hardware). [Try the original Pico controls](https://simplycissmus.github.io/RP2040_PCF8575_Eisenbahn_Steuerung/#simulator). |
+| [Model railway control](https://github.com/Simplycissmus/model-railway-controller) | I built [CarrierBoard V2.3](https://simplycissmus.github.io/model-railway-controller/#hardware) to simplify the wiring behind my father’s control desk. [Try the ESP32-S3 simulator](https://simplycissmus.github.io/model-railway-controller/#simulator). |
 
 ## Earlier contributions
 
